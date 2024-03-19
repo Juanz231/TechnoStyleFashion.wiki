@@ -3,27 +3,27 @@
 TechnoStyleFashion is an exciting e-commerce project specializing in the sale of personalized gifts for special occasions. We are dedicated to offering a wide range of carefully selected products that can be customized according to the individual tastes and preferences of our customers.
 
 ## Key Features
-* **Creative Collaboration Platform:**
+* ### **Creative Collaboration Platform:**
 We provide an online space where artists and craftsmen can showcase and market their personalized creations, fostering collaboration and promoting appreciation for personalized art.
 
-* **Wide Range of Customizable Items:**
+* ### **Wide Range of Customizable Items:**
 We offer an extensive selection of personalized products, ranging from home decor items to fashion accessories and unique gifts, all designed to suit the individual tastes of our customers.
 
-* **Intuitive User Experience:**
+* ### **Intuitive User Experience:**
 We strive to provide a hassle-free and user-friendly experience. Our platform allows users to comfortably explore products, customize their selections, and place orders securely and efficiently, all with just a few clicks.
-* **Diverse Customization Options:**
+* ### **Diverse Customization Options:**
 Our catalog encompasses a wide variety of customization options, such as engraving, custom printing, embroidery, bespoke design, choice of colors, and materials, ensuring that each gift is truly unique and special.
 
 ##  Technologies
-*  **Backend:**
+*  ### **Backend:**
 We're building an e-commerce project using Django-Python, a widely known framework, as our backend. Django's robust features will empower us to develop a comprehensive backend tailored to our specific needs, leveraging SQLite3 as our database.
-* **Frontend:**
+* ### **Frontend:**
 We'll employ HTML, CSS, and JavaScript for the frontend of our project. These essential web technologies will enable us to craft an engaging and interactive user experience, complementing Django's backend functionality.
 
 ## Mission and Vision
-* **Mission:**
+* ### **Mission:**
 To revolutionize online shopping experiences by delivering a seamless platform that seamlessly integrates personalized gifts with cutting-edge technology, fostering memorable moments of joy and connection for our customers.
-* **Vision:**
+* ### **Vision:**
 To become the leading destination for personalized gifting, recognized for our commitment to innovation, quality, and customer satisfaction, while continually pushing the boundaries of creativity and customization in the e-commerce landscape.
 
 ## TechnoStyleFashion Team
