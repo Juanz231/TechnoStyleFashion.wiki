@@ -33,3 +33,5 @@ To become the leading destination for personalized gifting, recognized for our c
 
 ## Links
 * **[Deliverable 1](https://github.com/Juanz231/TechnoStyleFashion/wiki/Deliverable-1)**
+* **[Programming Rules](https://github.com/Juanz231/TechnoStyleFashion/wiki/Programming-rules.)**
+* **[Programming Style Guide](https://github.com/Juanz231/TechnoStyleFashion/wiki/Programming-Style-Guide)**
