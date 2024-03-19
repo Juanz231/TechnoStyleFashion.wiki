@@ -36,3 +36,8 @@ Function names should be lowercase, with words separated by underscores as neces
 3. Comparisons to singletons like None should always be done with is or is not, never the equality operators.
 4. For example, do not rely on CPython’s efficient implementation of in-place string concatenation for statements in the form a += b or a = a + b. This optimization is fragile even in CPython (it only works for some types) and isn’t present at all in implementations that don’t use refcounting. In performance sensitive parts of the library, the ''.join() form should be used instead. 
 5. Be consistent in return statements. Either all return statements in a function should return an expression, or none of them should. If any return statement returns an expression, any return statements where no value is returned should explicitly state this as return None, and an explicit return statement should be present at the end of the function (if reachable).
+
+
+## Links
+* **[Back to Principal Page](https://github.com/Juanz231/TechnoStyleFashion/wiki)**
+* **[PEP 8 Org](https://pep8.org/#programming-recommendations)**
