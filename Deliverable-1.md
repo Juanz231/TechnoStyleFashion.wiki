@@ -7,4 +7,5 @@
 ![diagrama-arquitectura1](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9702b851-994e-4c54-bd7e-9050e6bed694)
 ![diagrama-arquitectura](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/7b040036-ccb6-4cfe-b91f-ebe65ad963f4)
 
-
+## Links
+* **[Back to Principal Page](https://github.com/Juanz231/TechnoStyleFashion/wiki)**
