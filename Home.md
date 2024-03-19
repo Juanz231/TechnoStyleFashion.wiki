@@ -30,3 +30,6 @@ To become the leading destination for personalized gifting, recognized for our c
 * **Daniel Alejandro Parra**
 * **Melisa Rua Henao**
 * **Juan Diego Lopez**
+
+## Links
+* **[Deliverable 1](https://github.com/Juanz231/TechnoStyleFashion/wiki/Deliverable-1)**
