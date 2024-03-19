@@ -8,7 +8,7 @@ Our web service specializes in analyzing and searching for clothing items or acc
 * There will be a main page where users can also view trending or most searched-for clothing items. This central hub provides users with insights into the latest fashion trends and popular products, enhancing their browsing experience and helping them stay informed.
 * We will have a chat where you can ask questions or suggest topics for the website. This interactive feature allows for real-time communication with our team, fostering engagement and providing users with personalized assistance and support.
 * Users will be able to leave comments on the clothing items on the page and give them a rating for others to read. This feature promotes user engagement and fosters a sense of community by allowing users to share their opinions and experiences with others, helping fellow shoppers make informed decisions.
-### We will have administrative users who will monitor the photos uploaded or displayed, as well as address any complaints or important notices that require action for the improvement of user experience. This ensures that our platform maintains high standards of quality and responsiveness, providing users with a safe and enjoyable shopping environment.
+> We will have administrative users who will monitor the photos uploaded or displayed, as well as address any complaints or important notices that require action for the improvement of user experience. This ensures that our platform maintains high standards of quality and responsiveness, providing users with a safe and enjoyable shopping environment.
 # Class Diagram
 ![image](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9289e4c7-efea-4fcb-ac17-08dffd5398f8)
 # Arquitecture Diagram
