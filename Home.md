@@ -1,6 +1,6 @@
 # TechnoStyleFashion
 ## Project Description
-TechnoStyleFashion is an exciting e-commerce project specializing in the sale of personalized gifts for special occasions. We are dedicated to offering a wide range of carefully selected products that can be customized according to the individual tastes and preferences of our customers.
+TechnoStyleFashion is a vibrant online store specializing in fashion and gift items. Our platform offers a diverse selection of clothing and accessories, along with customizable options to tailor your shopping experience. With the unique feature of visualizing your purchases on your avatar, we aim to provide a personalized and immersive shopping journey for our customers.
 
 ## Key Features
 * ### **Creative Collaboration Platform:**
