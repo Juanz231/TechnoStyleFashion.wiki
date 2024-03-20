@@ -11,6 +11,75 @@ Our web service specializes in analyzing and searching for clothing items or acc
 > We will have administrative users who will monitor the photos uploaded or displayed, as well as address any complaints or important notices that require action for the improvement of user experience. This ensures that our platform maintains high standards of quality and responsiveness, providing users with a safe and enjoyable shopping environment.
 # Class Diagram
 ![image](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9289e4c7-efea-4fcb-ac17-08dffd5398f8)
+## Descripción del diagrama de clases:
+### User
+We will have a User class that will have attributes such as Name, Phone Number, Email Address, and Address. The class will have the following class methods and Attributes:
+* **Attributes:** 
+1. Name (String) 
+2. Phone Number (Int) 
+3. Email Address (String) 
+4. Address (String)
+* **Methods:**
+1. Login(): Used for loggind into our platform.
+2. GoToMenu(): Navigates back to or displays a menu.
+3. Signin(): Registers a new user on our platform.
+### Search
+Manages product searches within the system. Stores search queries and a menu list. Provides methods for menu navigation, shop access, and product retrieval.
+* **Attributes:** 
+1. Productsearch(String)
+2. Menu(List)
+* **Methods:**
+1. GoToMenu(): Navigates back to or displays a menu.
+2. GoToShop(): Navigates to the shop section.
+3. GetProduct(): Retrieves product information based on the search query.
+### Shops
+Represents a store in the system. Stores store name, phone number, and address. Provides methods for product availability verification and product information retrieval.
+* **Attributes:**
+1. NameShop (String)
+2. PhoneNumber (Int)
+3. Address (String)
+* **Methods:**
+1. ProductVerification(): Verifies the availability of a product in the shop
+2. Product(): Retrieves information about the product from the shop
+### Shopping Cart
+Manages the user's shopping cart. Stores a list of selected shops, products, postal code, and delivery address. Provides methods for payment processing, shop addition, purchase delay, address change, and sale scheduling.
+* **Attributes:**
+1. ShopSelect (List)
+2. Bill (String)
+3. Product (List)
+4. PostalCode (String)
+5. Address (String)
+* **Methods:**
+1. Pay(): Processes payment for the items in the shopping cart.
+2. AddShop(): Adds a shop to the selected shops list.
+3. DelayShop(): Delays the purchase from a shop in the selected shops list.
+4. ChangeAddress(): Changes the delivery address for the shopping cart.
+5. ScheduleSale(): Schedules a sale for the items in the shopping cart.
+### Simulations
+Manages simulations within the system. Stores a 3D avatar and a product list. Provides methods for adding products, setting the avatar, and generating simulation bills.
+* **Attributes:**
+1. Avatar (3D)
+2. Product (List)
+* **Methods:**
+1. AddProduct(): Adds a product to the simulation.
+2. SetAvatar(): Sets the 3D avatar for the simulation.
+3. BillSimulations(): Generates a bill for the simulation, including the cost of the products.
+### Pays
+Manages payment methods within the system. Stores PayPal and credit card information. Provides methods for payment verification and adding credit cards.
+* **Attributes:**
+1. PayPal (String)
+2. CreditCard (Int)
+* **Methods:**
+1. PayVerification(): Verify the payment details provided.
+2. AddCard(): Add a new credit card to the payment methods.
+### Delivery
+Manages product deliveries. Stores user address and name. Provides methods for transportation and pickup.
+* **Attributes:**
+1. AddressUser (String)
+2. NameUser (String)
+* **Methods:**
+1. Transport(): Initiates the transportation process for the delivery.
+2. PickItUp(): Allows the user to pick up the delivery.
 # Arquitecture Diagram
 ![diagrama-arquitectura1](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9702b851-994e-4c54-bd7e-9050e6bed694)
 ![diagrama-arquitectura](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/7b040036-ccb6-4cfe-b91f-ebe65ad963f4)
