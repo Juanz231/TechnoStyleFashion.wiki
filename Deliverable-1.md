@@ -11,7 +11,7 @@ Our web service specializes in analyzing and searching for clothing items or acc
 > We will have administrative users who will monitor the photos uploaded or displayed, as well as address any complaints or important notices that require action for the improvement of user experience. This ensures that our platform maintains high standards of quality and responsiveness, providing users with a safe and enjoyable shopping environment.
 # Class Diagram
 ![image](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9289e4c7-efea-4fcb-ac17-08dffd5398f8)
-## Descripción del diagrama de clases:
+## Class Diagram Description
 ### User
 We will have a User class that will have attributes such as Name, Phone Number, Email Address, and Address. The class will have the following class methods and Attributes:
 * **Attributes:** 
