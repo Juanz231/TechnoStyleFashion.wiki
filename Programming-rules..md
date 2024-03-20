@@ -13,7 +13,7 @@ Prioritize security in our application development process, implementing robust 
 Clearly define the connections between models.
 * ### **Data Consistency:**
 Ensure data coherence by employing database constraints and model validations
-* ### **"Logic Separation:**
+* ### **Logic Separation:**
 Keep views as lean as possible by delegating business logic to other components such as services. This practice enhances code readability and maintainability, allowing for clearer separation of concerns and facilitating easier debugging and testing processes.
 * ### **View Documentation:**
 Enhance code clarity by incorporating comprehensive documentation for each view. This documentation should outline the view's intended functionality, detail the parameters it expects, and specify the format of the response it generates. By providing clear guidance, developers can better understand and utilize the views within the application, streamlining the development process and facilitating easier maintenance and collaboration.
