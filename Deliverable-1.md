@@ -81,8 +81,10 @@ Manages product deliveries. Stores user address and name. Provides methods for t
 1. Transport(): Initiates the transportation process for the delivery.
 2. PickItUp(): Allows the user to pick up the delivery.
 # Arquitecture Diagram
-![diagrama-arquitectura1](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/9702b851-994e-4c54-bd7e-9050e6bed694)
+![diagrama-nuevo-2 drawio](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/fedda48d-7483-436e-926c-68d91dfb7fef)
+
 ![diagrama-arquitectura](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/7b040036-ccb6-4cfe-b91f-ebe65ad963f4)
 
 ## Links
 * **[Back to Principal Page](https://github.com/Juanz231/TechnoStyleFashion/wiki)**
+![diagrama-nuevo-2 drawio](https://github.com/Juanz231/TechnoStyleFashion/assets/104535792/fedda48d-7483-436e-926c-68d91dfb7fef)
